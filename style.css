@@ -1,0 +1,23 @@
+body{
+    background-color:black
+}
+form{
+    background-color: white; /*função para trocar a cor de fundo*/
+    width: 400px;/*mexe com a largura do item */
+    height: 350px;/*mexe com altura do meu item*/
+    margin: 0 auto;/*este comando da espaçamento;*/
+    display:flex;/*flexiona a pagina, faz cada item ficar um lado do outro*/
+    flex-direction: column;/* altera a direção da página;*/
+}
+img{
+    width: 200px
+    ;
+}
+div{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    display: flex;
+    flex-direction: column;
+}
